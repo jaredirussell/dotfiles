@@ -11,3 +11,6 @@ alias gcm='git commit -m'
 alias gi='git init'
 alias gcl='git clone'
 alias k='kubectl'
+
+# python
+alias py='python3'
